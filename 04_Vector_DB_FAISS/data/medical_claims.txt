@@ -1,0 +1,14 @@
+Patient Name: John Smith
+Policy Number: POL12345
+Hospital: Apollo Hospital
+Claim Amount: 45000
+
+Patient Name: David
+Policy Number: POL56789
+Hospital: Fortis Hospital
+Claim Amount: 67000
+
+Patient Name: Alice
+Policy Number: POL99999
+Hospital: MGM Hospital
+Claim Amount: 55000
